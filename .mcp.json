@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nicia": { "type": "http", "url": "https://api.nicia.ai/mcp" }
+  }
+}

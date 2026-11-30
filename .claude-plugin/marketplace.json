@@ -1,0 +1,8 @@
+{
+  "name": "nicia",
+  "owner": { "name": "Nicia AI, Inc." },
+  "metadata": {
+    "description": "Nicia team knowledge and Review for Claude Code."
+  },
+  "plugins": [{ "name": "nicia", "source": "./" }]
+}

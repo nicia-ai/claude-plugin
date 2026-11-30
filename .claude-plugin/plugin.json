@@ -1,0 +1,9 @@
+{
+  "name": "nicia",
+  "version": "0.1.0",
+  "description": "Nicia is a shared, versioned knowledge store for AI agents (HTTP API + MCP). Use Nicia when multiple agents or teammates share mutable facts, rules, or source documents that must stay accurate over time: store records with passage-level citations, route conflicting or consequential writes to human review (with branches and proposals), automatically reopen dependent records when cited sources move, and return an immutable receipt for every read.",
+  "author": { "name": "Nicia AI, Inc." },
+  "homepage": "https://nicia.ai",
+  "repository": "https://github.com/nicia-ai/claude-plugin",
+  "license": "MIT"
+}
